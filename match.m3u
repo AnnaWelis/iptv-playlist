@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 ,Матч! TB HD
+http://85.112.114.11:8088/udp/238.2.50.8:1234
+#EXTINF:-1 ,Матч! Премьер HD
+http://85.11.144.9:4222/MatchPremier?token=test
+#EXTINF:-1 ,Матч! Премьер HD
+https://bl.uma.media/live/126866/HLS/6866944_4,4614144_3,2883584_2,1153024_1/1613528396/a906596714d5111da51743ee194afc5f/playlist.m3u8
+#EXTINF:-1 ,Маtch Futbol 1
+http://95.183.43.237:8080/258/index.m3u8
+#EXTINF:-1 ,Маtch Futbol 1
+http://90.188.227.251:4022/udp/233.7.70.29:5000
+#EXTINF:-1 ,Маtch Futbol 2
+http://95.183.43.237:8080/259/index.m3u8
+#EXTINF:-1 ,Маtch Futbol 2
+http://90.188.227.251:4022/udp/233.7.70.31:5000
+#EXTINF:-1 ,Маtch Futbol 3
+http://95.183.43.237:8080/260/index.m3u8
+#EXTINF:-1 ,Футбольный HD
+http://195.2.74.99/channel/397ac7f7/index.m3u8?q=76e2e28c6098712f77c0a0812f81b8c1
+#EXTINF:-1 ,МАТЧ! СТРАНА HD
+https://bl.uma.media/live/291661/HLS/4614144_3/1/1/playlist.m3u8
+#EXTINF:-1 ,МИР БАСКЕТБОЛА HD
+http://dmi3y-tv.ru/hls/CH_MIR_BASKETBOLAHD.m3u8
+#EXTINF:-1 ,МАТЧ! БОЕЦ
+http://46.19.100.174:4450/play/a00q/index.m3u8
+#EXTINF:-1 ,МАТЧ! БОЕЦ
+http://94.158.36.148:13000/play/a01v/index.m3u8
+#EXTINF:-1 ,Матч! Игра
+http://193.233.9.49/streams/media/Match_Igra/index.m3u8
+#EXTINF:-1 ,Матч! Арена HD
+http://193.233.9.49/streams/media/Match_Arena_HD/index.m3u8
+#EXTINF:-1 ,Матч! Арена HD
+http://94.158.36.148:13000/play/a01w/index.m3u8
+#EXTINF:-1 ,EUROSPORT 1
+http://94.158.36.148:13000/play/a020/index.m3u8
+#EXTINF:-1 ,Конный мир HD
+https://bl.uma.media/live/400930/HLS/4614144_3/1/1/playlist.m3u8
